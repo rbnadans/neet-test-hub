@@ -1,0 +1,14 @@
+[
+ {
+  "id": "sample-mini-mock-1",
+  "title": "Sample Mini Mock 1",
+  "description": "24 questions across Physics, Chemistry, Botany and Zoology to try the test engine.",
+  "durationMin": 30,
+  "questionIds": [
+   "phy-001","phy-002","phy-003","phy-004","phy-005","phy-006",
+   "che-001","che-002","che-003","che-004","che-005","che-006",
+   "bot-001","bot-002","bot-003","bot-004","bot-005","bot-006",
+   "zoo-001","zoo-002","zoo-003","zoo-004","zoo-005","zoo-006"
+  ]
+ }
+]

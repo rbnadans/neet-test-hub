@@ -1,0 +1,294 @@
+{
+ "physics": [
+  {
+   "slug": "physical-world-and-measurement",
+   "name": "Physical World and Measurement"
+  },
+  {
+   "slug": "kinematics",
+   "name": "Kinematics"
+  },
+  {
+   "slug": "laws-of-motion",
+   "name": "Laws of Motion"
+  },
+  {
+   "slug": "work-energy-and-power",
+   "name": "Work, Energy and Power"
+  },
+  {
+   "slug": "rotational-motion",
+   "name": "Rotational Motion"
+  },
+  {
+   "slug": "gravitation",
+   "name": "Gravitation"
+  },
+  {
+   "slug": "properties-of-solids-and-liquids",
+   "name": "Properties of Solids and Liquids"
+  },
+  {
+   "slug": "thermodynamics",
+   "name": "Thermodynamics"
+  },
+  {
+   "slug": "kinetic-theory-of-gases",
+   "name": "Kinetic Theory of Gases"
+  },
+  {
+   "slug": "oscillations-and-waves",
+   "name": "Oscillations and Waves"
+  },
+  {
+   "slug": "electrostatics",
+   "name": "Electrostatics"
+  },
+  {
+   "slug": "current-electricity",
+   "name": "Current Electricity"
+  },
+  {
+   "slug": "magnetic-effects-of-current-and-magnetism",
+   "name": "Magnetic Effects of Current and Magnetism"
+  },
+  {
+   "slug": "electromagnetic-induction-and-alternating-currents",
+   "name": "Electromagnetic Induction and Alternating Currents"
+  },
+  {
+   "slug": "electromagnetic-waves",
+   "name": "Electromagnetic Waves"
+  },
+  {
+   "slug": "optics",
+   "name": "Optics"
+  },
+  {
+   "slug": "dual-nature-of-matter-and-radiation",
+   "name": "Dual Nature of Matter and Radiation"
+  },
+  {
+   "slug": "atoms-and-nuclei",
+   "name": "Atoms and Nuclei"
+  },
+  {
+   "slug": "electronic-devices",
+   "name": "Electronic Devices"
+  }
+ ],
+ "chemistry": [
+  {
+   "slug": "some-basic-concepts-of-chemistry",
+   "name": "Some Basic Concepts of Chemistry"
+  },
+  {
+   "slug": "structure-of-atom",
+   "name": "Structure of Atom"
+  },
+  {
+   "slug": "classification-of-elements-and-periodicity",
+   "name": "Classification of Elements and Periodicity"
+  },
+  {
+   "slug": "chemical-bonding-and-molecular-structure",
+   "name": "Chemical Bonding and Molecular Structure"
+  },
+  {
+   "slug": "thermodynamics",
+   "name": "Thermodynamics"
+  },
+  {
+   "slug": "equilibrium",
+   "name": "Equilibrium"
+  },
+  {
+   "slug": "redox-reactions",
+   "name": "Redox Reactions"
+  },
+  {
+   "slug": "hydrocarbons",
+   "name": "Hydrocarbons"
+  },
+  {
+   "slug": "organic-chemistry-basic-principles",
+   "name": "Organic Chemistry Basic Principles"
+  },
+  {
+   "slug": "solutions",
+   "name": "Solutions"
+  },
+  {
+   "slug": "electrochemistry",
+   "name": "Electrochemistry"
+  },
+  {
+   "slug": "chemical-kinetics",
+   "name": "Chemical Kinetics"
+  },
+  {
+   "slug": "d-and-f-block-elements",
+   "name": "d and f Block Elements"
+  },
+  {
+   "slug": "coordination-compounds",
+   "name": "Coordination Compounds"
+  },
+  {
+   "slug": "haloalkanes-and-haloarenes",
+   "name": "Haloalkanes and Haloarenes"
+  },
+  {
+   "slug": "alcohols-phenols-and-ethers",
+   "name": "Alcohols, Phenols and Ethers"
+  },
+  {
+   "slug": "aldehydes-ketones-and-carboxylic-acids",
+   "name": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  {
+   "slug": "amines",
+   "name": "Amines"
+  },
+  {
+   "slug": "biomolecules",
+   "name": "Biomolecules"
+  },
+  {
+   "slug": "p-block-elements",
+   "name": "p-Block Elements"
+  }
+ ],
+ "botany": [
+  {
+   "slug": "the-living-world",
+   "name": "The Living World"
+  },
+  {
+   "slug": "biological-classification",
+   "name": "Biological Classification"
+  },
+  {
+   "slug": "plant-kingdom",
+   "name": "Plant Kingdom"
+  },
+  {
+   "slug": "morphology-of-flowering-plants",
+   "name": "Morphology of Flowering Plants"
+  },
+  {
+   "slug": "anatomy-of-flowering-plants",
+   "name": "Anatomy of Flowering Plants"
+  },
+  {
+   "slug": "cell-the-unit-of-life",
+   "name": "Cell: The Unit of Life"
+  },
+  {
+   "slug": "cell-cycle-and-cell-division",
+   "name": "Cell Cycle and Cell Division"
+  },
+  {
+   "slug": "photosynthesis-in-higher-plants",
+   "name": "Photosynthesis in Higher Plants"
+  },
+  {
+   "slug": "respiration-in-plants",
+   "name": "Respiration in Plants"
+  },
+  {
+   "slug": "plant-growth-and-development",
+   "name": "Plant Growth and Development"
+  },
+  {
+   "slug": "sexual-reproduction-in-flowering-plants",
+   "name": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+   "slug": "principles-of-inheritance-and-variation",
+   "name": "Principles of Inheritance and Variation"
+  },
+  {
+   "slug": "molecular-basis-of-inheritance",
+   "name": "Molecular Basis of Inheritance"
+  },
+  {
+   "slug": "organisms-and-populations",
+   "name": "Organisms and Populations"
+  },
+  {
+   "slug": "ecosystem",
+   "name": "Ecosystem"
+  },
+  {
+   "slug": "biodiversity-and-conservation",
+   "name": "Biodiversity and Conservation"
+  }
+ ],
+ "zoology": [
+  {
+   "slug": "animal-kingdom",
+   "name": "Animal Kingdom"
+  },
+  {
+   "slug": "structural-organisation-in-animals",
+   "name": "Structural Organisation in Animals"
+  },
+  {
+   "slug": "biomolecules",
+   "name": "Biomolecules"
+  },
+  {
+   "slug": "digestion-and-absorption",
+   "name": "Digestion and Absorption"
+  },
+  {
+   "slug": "breathing-and-exchange-of-gases",
+   "name": "Breathing and Exchange of Gases"
+  },
+  {
+   "slug": "body-fluids-and-circulation",
+   "name": "Body Fluids and Circulation"
+  },
+  {
+   "slug": "excretory-products-and-elimination",
+   "name": "Excretory Products and Elimination"
+  },
+  {
+   "slug": "locomotion-and-movement",
+   "name": "Locomotion and Movement"
+  },
+  {
+   "slug": "neural-control-and-coordination",
+   "name": "Neural Control and Coordination"
+  },
+  {
+   "slug": "chemical-coordination-and-integration",
+   "name": "Chemical Coordination and Integration"
+  },
+  {
+   "slug": "human-reproduction",
+   "name": "Human Reproduction"
+  },
+  {
+   "slug": "reproductive-health",
+   "name": "Reproductive Health"
+  },
+  {
+   "slug": "evolution",
+   "name": "Evolution"
+  },
+  {
+   "slug": "human-health-and-disease",
+   "name": "Human Health and Disease"
+  },
+  {
+   "slug": "biotechnology-principles-and-processes",
+   "name": "Biotechnology: Principles and Processes"
+  },
+  {
+   "slug": "biotechnology-and-its-applications",
+   "name": "Biotechnology and its Applications"
+  }
+ ]
+}
