@@ -10,11 +10,13 @@
     "import-csv": "node scripts/import-csv.mjs"
   },
   "dependencies": {
+    "katex": "0.16.11",
     "next": "14.2.35",
     "react": "18.3.1",
     "react-dom": "18.3.1"
   },
   "devDependencies": {
+    "@types/katex": "0.16.7",
     "@types/node": "20.14.0",
     "@types/react": "18.3.3",
     "typescript": "5.5.4"

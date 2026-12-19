@@ -10,4 +10,5 @@ module.exports = {
   images: { unoptimized: true },
   basePath,
   assetPrefix: basePath || undefined,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath }, // used for <img> paths
 };
